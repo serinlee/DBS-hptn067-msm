@@ -80,5 +80,4 @@ interpret small PBMC differences with this in mind.
 | `HPTN067/` | Per-individual simulation (`run.hptn067.R`) and analysis |
 | `calibration/` | Model calibration against Anderson et al. (DBS) and STRAND (PBMC) |
 | `figures/` | Figure-generation scripts |
-| `DBS_snapshots_main_v2.Rmd`, `DBS_snapshots_suppl_v2.Rmd` | Manuscript main text and supplement |
 
