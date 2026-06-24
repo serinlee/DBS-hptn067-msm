@@ -1,0 +1,43 @@
+# ───────────────────────── OS / editor junk ─────────────────────────
+.DS_Store
+*~
+~$*
+.Rhistory
+.Rapp.history
+.RData
+.RDataTmp*
+.Rproj.user/
+
+# ──────────── Generated manuscript figures (regenerate via figures/*.R) ───────────
+# Scripts live in figures/ ; generated PNGs go to figures/output/ (not committed).
+figures/output/
+figures/*.png
+figures/*.pdf
+
+# ════════════════════════════ DATA LAYER ════════════════════════════
+# Individual-level clinical / dosing inputs — keep LOCAL, never publish.
+# (e.g. HPTN067_cleaned_*.csv, harlem_all.csv, *_DBS_all/agg, *_pbmc_all/agg —
+#  per-individual concentration & comparison data.)
+HPTN067/Data/
+
+# Ignore ALL .rds / .csv (no data products committed; the analysis regenerates the
+# summary .rds, and the .Rmd read those locally after the pipeline is run).
+*.rds
+*.csv
+
+# Small non-sensitive standard-regimen reference input used by calibration.
+!calibration/Anderson_DBS/standardDBS.csv
+
+# ───────── Kept local, NOT published ─────────
+# Table generation is reproduced inline by the .Rmd files, so these standalone
+# table scripts are redundant for the public repo.
+figures/Analyze_results_Bangkok.R
+figures/Analyze_results_Harlem.R
+# Author/coauthor-only helpers and notes (not needed by readers).
+run_local.sh
+HPTN067/run_local.sh
+setup_check.R
+README_DEV.md
+# stray backups
+*.OLD.R.bak
+*.R.bak
